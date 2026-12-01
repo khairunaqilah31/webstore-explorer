@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Store Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <h1 class="brand">Web Store Explorer</h1>
+      <form id="search-form" class="controls" role="search">
+        <label for="search-input" class="visually-hidden">Search products</label>
+        <input type="text" id="search-input" placeholder="Search by title..." autocomplete="off">
+        <button type="submit" id="search-btn" class="btn btn-green">Search</button>
+        <button type="button" id="fetch-btn" class="btn btn-outline">Show All</button>
+      </form>
+    </div>
+  </header>
+
+  <!-- Decorative "latte layers" stripe -->
+  <div class="latte-layers" aria-hidden="true">
+    <span class="layer-matcha"></span>
+    <span class="layer-milk"></span>
+    <span class="layer-strawberry"></span>
+  </div>
+
+  <div class="container status-row">
+    <p id="status-message" class="status" role="status" aria-live="polite"></p>
+  </div>
+
+  <main class="container dashboard">
+    <section class="products">
+      <h2>Available Products</h2>
+      <div id="results-grid" class="grid"></div>
+    </section>
+
+    <aside class="favorites-panel">
+      <h2>My Favorites <span id="fav-counter" class="badge">0</span></h2>
+      <div id="favorites-list" class="fav-list"></div>
+      <p class="note">Saved in this browser – your favorites stay after refresh.</p>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-stripe" aria-hidden="true"></div>
+    <p>Data from Fake Store API</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
